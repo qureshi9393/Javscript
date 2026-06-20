@@ -1,0 +1,215 @@
+.navbar{
+    background: white !important;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+    padding: 15px 30px;
+}
+
+.navbar-brand{
+    font-size: 24px;
+    transition: 0.3s;
+}
+
+.navbar-brand:hover{
+    transform: scale(1.05);
+}
+
+.navbar-brand img{
+    transition: 0.5s;
+}
+
+.navbar-brand img:hover{
+    transform: rotate(360deg);
+}
+
+.nav-link{
+    position: relative;
+    margin: 0 10px;
+    color: #333 !important;
+    transition: 0.3s;
+}
+
+.nav-link:hover{
+    color: #0d6efd !important;
+}
+
+.nav-link::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 3px;
+    left: 0;
+    bottom: -5px;
+    background: #0d6efd;
+    transition: 0.4s;
+}
+
+.nav-link:hover::after{
+    width: 100%;
+}
+
+.dropdown-menu{
+    border: none;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    animation: fadeDown 0.4s;
+}
+
+@keyframes fadeDown{
+    from{
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.btn-cart{
+    background: #0d6efd;
+    color: white;
+    border-radius: 25px;
+    padding: 8px 20px;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-cart:hover{
+    transform: translateY(-3px);
+    background: #084298;
+}
+  body{
+    background: bisque;
+
+  }
+  .card{
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+     box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+     transition: all 0.4s ease;
+     margin-bottom: 30px;
+  }
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+}
+.card img{
+    height: 300px;
+    object-fit: cover;
+}
+.card-body{
+    text-align: center;
+    padding: 25px;
+}
+.card-title{
+font-size: 24px;
+font-weight: bold;
+}
+.price{
+    color: green;
+    font-size: 22px;
+font-weight: bold;
+
+}
+.btn-custom{
+background: #0d6efd;
+color: white;
+border: none;
+padding: 10px 25px;
+border-radius: 30px;
+transition: 0.3s;
+}
+.btn-custom:hover{
+    background: firebrick;
+
+}
+/* Hero */
+.hero{
+height:70vh;
+background:
+linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+url("https://images.pexels.com/photos/5632402/pexels-photo-5632402.jpeg");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+font-weight:bold;
+}
+
+.about-card{
+padding:25px;
+border-radius:15px;
+background:white;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.about-card:hover{
+transform:translateY(-8px);
+}
+
+.img-box img{
+width:100%;
+border-radius:15px;
+}
+
+
+/* ===== CONTACT HERO IMAGE ===== */
+.contact-hero{
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px    ;
+}
+
+
+/* ===== FORM CONTAINER ===== */
+.form-container{
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+/* input styling */
+.contact-form input,
+.contact-form select{
+    border-radius: 8px;
+    padding: 10px;
+}
+
+/* submit button */
+.contact-form button{
+    width: 100%;
+    padding: 12px;
+    font-weight: bold;
+
+}
+.contact-image{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+.contact-image img{
+    width: 80%;
+    max-width: 900px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
